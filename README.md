@@ -1,20 +1,27 @@
-### Práctica: Estructuras Dinamicas Lineales
+# Práctica: Estructuras Dinámicas Lineales
+
+## Información del Estudiante
+
+| Dato | Información |
+|------|-------------|
+| Nombre | Sebastian Muñoz |
+| Curso | Estructuras de Datos |
+| Fecha | 08 de junio de 2026 |
+
 ---
-## Datos del Estudiante
--Nombre: Sebastian Muñoz
--Curso: Estructuras de Datos
+
+## Descripción
+
+En esta práctica se implementan diferentes **estructuras dinámicas lineales** utilizando Java, con el objetivo de comprender su funcionamiento y aplicación en la resolución de problemas.
+
+### Estructuras implementadas
+
+- Listas enlazadas
+- Pilas (Stack)
+- Colas (Queue)
+
 ---
-## 1. Implementacion de estructuras dinámicas lineales
----
-Fecha: 08 de Junio de 2026
 
-Descripcion: 
-En esta seccion se implementaran las siguientes estructuras dinamicas lineales:
+## Ejercicio 1: Invertir un String utilizando una Pila
 
--Listas enlazadas
--Pilas con Stack 
--Colas 
-
-Ejercicio 1: invertir un String utilizando una pila
-
-Captura del codigo:
+![Captura del código](image.png)
