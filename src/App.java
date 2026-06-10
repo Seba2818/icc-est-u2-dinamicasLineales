@@ -10,13 +10,22 @@ public class App {
         runQueue();
         runStack();
 
+        System.out.println("\n EJERCICIO 1");
+
         Ejercicio1 ejercicio1 = new Ejercicio1();
         String texto = "COMPUTACION";
         String invertido = ejercicio1.invertString(texto);
         System.out.println(invertido);
-    }
 
-    
+        System.out.println("\n EJERCICIO 2");
+
+        Ejercicio2 ejercicio2 = new Ejercicio2();
+        String texto1 = "radar";
+        String texto2 = "computacion";
+
+        System.out.println(texto1 + " -> " + ejercicio2.esPalindromo(texto1));
+        System.out.println(texto2 + " -> " + ejercicio2.esPalindromo(texto2));
+    }
 
     private static void runStack(){
         Stack < String > pila = new Stack <> ();

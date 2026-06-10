@@ -11,7 +11,7 @@ public class Ejercicio1 {
     public String invertString(String texto) {
 
         Deque<Character> pila = new ArrayDeque<>();
-
+        
         // Apilar cada letra
         for (char letra : texto.toCharArray()) {
             pila.push(letra);
